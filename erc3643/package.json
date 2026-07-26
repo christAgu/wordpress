@@ -1,0 +1,20 @@
+{
+  "name": "erc3643-tutorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Token ERC-3643 (T-REX) construit pas a pas, en mode test",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "chai": "^4.5.0",
+    "ethers": "^6.14.0",
+    "hardhat": "^2.29.0"
+  }
+}

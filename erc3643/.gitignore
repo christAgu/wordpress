@@ -1,0 +1,11 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+
+# Secrets : ne JAMAIS committer une cle privee ou une URL RPC
+.env
+.env.*
+!.env.example
